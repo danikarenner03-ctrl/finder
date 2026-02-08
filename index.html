@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Finder</title>
+
+<style>
+body {
+  margin: 0;
+  background: #e9ecf2;s
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.finder-icon {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  width: 64px;
+  cursor: pointer;
+}
+
+.finder-window {
+  width: 900px;
+  height: 560px;
+  background: #f5f5f7;
+  border-radius: 10px;
+  position: fixed;
+  top: 80px;
+  left: 80px;
+  box-shadow: 0 30px 60px rgba(0,0,0,.25);
+  display: none;
+}
+
+.titlebar {
+  height: 44px;
+  background: #ededf0;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+}
+
+.close {
+  width: 12px;
+  height: 12px;
+  background: #ff5f57;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.content {
+  padding: 20px;
+}
+.file {
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<img
+  src="https://upload.wikimedia.org/wikipedia/commons/5/53/Finder_Icon_macOS.png"
+  class="finder-icon"
+  onclick="openFinder()"
+/>
+
+<div class="finder-window" id="finder">
+  <div class="titlebar">
+    <div class="close" onclick="closeFinder()"></div>
+  </div>
+
+  <div class="content">
+    <div class="file">Project 01</div>
+    <div class="file">Project 02</div>
+    <div class="file">Project 03</div>
+  </div>
+</div>
+
+<script>
+function openFinder() {
+  document.getElementById("finder").style.display = "block";
+}
+function closeFinder() {
+  document.getElementById("finder").style.display = "none";
+}
+</script>
+
+</body>
+</html>
